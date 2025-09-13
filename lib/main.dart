@@ -23,9 +23,7 @@ class MainApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: 'Teste flutter - Alloy',
       theme: lightTheme(),
-      home: Scaffold(
-        body: PosPage(),
-      ),
+      home: const PosPage(),
     );
   }
 }
